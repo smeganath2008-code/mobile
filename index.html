@@ -3,345 +3,319 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MG MOBILES | Discover. Compare. Shop.</title>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-
+  <title>MG MOBILES | Premium Mobile Store</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
-  <div class="ambient ambient-one"></div>
-  <div class="ambient ambient-two"></div>
+  <div class="background-glow glow-one"></div>
+  <div class="background-glow glow-two"></div>
 
-  <header class="site-header">
-    <a class="brand" href="#home">
-      <span class="brand-mark">MG</span>
-      <span>MG<span class="brand-accent">MOBILES</span>
-        <small>DISCOVER. COMPARE. SHOP.</small>
-      </span>
-    </a>
+  <header class="navbar">
+    <a href="#" class="logo">MG <span>MOBILES</span></a>
 
-    <button class="icon-btn menu-toggle" id="menuToggle">☰</button>
+    <button class="menu-toggle" id="menuToggle">☰</button>
 
-    <nav id="mainNav">
-      <a class="nav-link active" href="#home">Home</a>
-      <a class="nav-link" href="#mobiles">Mobiles</a>
-      <a class="nav-link" href="#reviews">Reviews</a>
-      <a class="nav-link" href="#compare">Compare</a>
-      <a class="nav-link" href="#about">About</a>
+    <nav id="navMenu">
+      <a href="#home">Home</a>
+      <a href="#mobiles">Mobiles</a>
+      <a href="#finder">AI Finder</a>
+      <a href="#wishlist">Wishlist <span id="wishCount">0</span></a>
+      <a href="#orders">Orders</a>
+      <a href="#reviews">Reviews</a>
     </nav>
 
-    <div class="header-actions">
-      <button class="icon-btn" id="themeToggle">☼</button>
-      <button class="icon-btn" id="wishlistTop">
-        ♡ <span class="count" id="wishlistCount">0</span>
-      </button>
-      <button class="cart-btn" id="cartOpen">
-        Cart 🛒 <b id="cartCount">0</b>
-      </button>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeToggle" title="Change theme">☀</button>
+      <a href="#cart" class="cart-link">🛒 Cart <span id="cartCount">0</span></a>
     </div>
   </header>
 
   <main>
-
-    <!-- HOME SECTION -->
-    <section class="hero section-wrap" id="home">
-      <div class="hero-copy">
-        <span class="eyebrow">YOUR SMARTPHONE DESTINATION</span>
-
-        <h1>
-          Find the phone<br>
-          that fits <span class="gradient-text">your world.</span>
-        </h1>
-
-        <p>
-          Honest reviews, clear comparisons and a smarter
-          way to shop for your next smartphone.
-        </p>
-
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#mobiles">Explore mobiles ↗</a>
-          <a class="btn btn-ghost" href="#compare">Compare phones</a>
+    <!-- HERO -->
+    <section class="hero section" id="home">
+      <div class="hero-content reveal">
+        <span class="tag">✦ THE FUTURE OF SMARTPHONES</span>
+        <h1>Discover Your<br><span>Perfect Mobile.</span></h1>
+        <p>Explore premium smartphones, compare features and find your perfect device at MG MOBILES.</p>
+        <div class="hero-buttons">
+          <a href="#mobiles" class="btn primary-btn">Explore Mobiles ↗</a>
+          <a href="#finder" class="btn outline-btn">Find My Mobile</a>
         </div>
-
         <div class="hero-stats">
-          <div><strong>8+</strong><span>Featured phones</span></div>
-          <div><strong>6</strong><span>Popular brands</span></div>
-          <div><strong>100%</strong><span>Easy discovery</span></div>
+          <div><strong>50+</strong><small>Mobiles</small></div>
+          <div><strong>20+</strong><small>Brands</small></div>
+          <div><strong>100%</strong><small>Demo Experience</small></div>
         </div>
       </div>
 
-      <div class="hero-visual">
-        <div class="hero-orbit orbit-a"></div>
-        <div class="hero-orbit orbit-b"></div>
-
+      <div class="hero-visual reveal">
+        <div class="hero-orbit orbit-one"></div>
+        <div class="hero-orbit orbit-two"></div>
         <div class="hero-phone">
           <div class="phone-camera"></div>
           <div class="phone-screen">
             <span>MG</span>
-            <b>Make it<br>smart.</b>
-            <small>DISCOVER MORE</small>
+            <strong>MOBILES</strong>
+            <small>Beyond Limits</small>
           </div>
         </div>
-
-        <div class="float-chip chip-rating">
-          ★ <b>4.9</b>
-          <small>Top rated</small>
-        </div>
-
-        <div class="float-chip chip-review">
-          ✦
-          <div>
-            <b>Smart choices</b>
-            <small>Start with a review</small>
-          </div>
-        </div>
+        <div class="floating-label label-one">⚡ Next Gen</div>
+        <div class="floating-label label-two">✦ Premium</div>
       </div>
     </section>
 
     <!-- BRANDS -->
-    <section class="trust-strip section-wrap">
-      <span>EXPLORE TOP BRANDS</span>
-      <div>APPLE</div>
-      <div>SAMSUNG</div>
-      <div>ONEPLUS</div>
-      <div>GOOGLE</div>
-      <div>VIVO</div>
-      <div>XIAOMI</div>
+    <section class="brand-strip">
+      <span>APPLE</span><span>SAMSUNG</span><span>ONEPLUS</span>
+      <span>VIVO</span><span>OPPO</span><span>REDMI</span><span>REALME</span>
     </section>
 
-    <!-- MOBILE PRODUCTS -->
-    <section class="section-wrap section" id="mobiles">
-
-      <div class="section-heading">
-        <div>
-          <span class="eyebrow">THE COLLECTION</span>
-          <h2>Find your next <span class="gradient-text">favourite.</span></h2>
-          <p>Browse popular smartphones and discover the details that matter.</p>
-        </div>
+    <!-- PRODUCTS -->
+    <section class="section" id="mobiles">
+      <div class="section-heading reveal">
+        <span class="tag">OUR COLLECTION</span>
+        <h2>Explore <span>Mobiles</span></h2>
+        <p>Find the smartphone that matches your lifestyle.</p>
       </div>
 
-      <div class="toolbar">
-        <label class="search-box">
-          <span>⌕</span>
-          <input id="searchInput" type="search"
-            placeholder="Search mobile, brand or feature...">
-        </label>
+      <div class="filter-panel reveal">
+        <input type="search" id="searchInput" placeholder="Search mobile name or brand...">
 
         <select id="brandFilter">
-          <option value="all">All brands</option>
+          <option value="all">All Brands</option>
+          <option>Apple</option>
+          <option>Samsung</option>
+          <option>OnePlus</option>
+          <option>Vivo</option>
+          <option>Oppo</option>
+          <option>Redmi</option>
+          <option>Realme</option>
+        </select>
+
+        <select id="categoryFilter">
+          <option value="all">All Categories</option>
+          <option value="Flagship">Flagship</option>
+          <option value="Mid-range">Mid-range</option>
+          <option value="Budget">Budget</option>
+        </select>
+
+        <select id="ramFilter">
+          <option value="all">Any RAM</option>
+          <option value="4">4 GB+</option>
+          <option value="6">6 GB+</option>
+          <option value="8">8 GB+</option>
+          <option value="12">12 GB+</option>
+        </select>
+
+        <select id="storageFilter">
+          <option value="all">Any Storage</option>
+          <option value="128">128 GB+</option>
+          <option value="256">256 GB+</option>
+          <option value="512">512 GB+</option>
+        </select>
+
+        <select id="cameraFilter">
+          <option value="all">Any Camera</option>
+          <option value="50">50 MP+</option>
+          <option value="100">100 MP+</option>
         </select>
 
         <select id="sortFilter">
-          <option value="featured">Featured</option>
-          <option value="low">Price: low to high</option>
-          <option value="high">Price: high to low</option>
-          <option value="rating">Top rated</option>
+          <option value="default">Sort By</option>
+          <option value="low">Price: Low to High</option>
+          <option value="high">Price: High to Low</option>
+          <option value="name">Name: A to Z</option>
         </select>
+
+        <div class="price-filter">
+          <input type="number" id="minPrice" placeholder="Min ₹">
+          <input type="number" id="maxPrice" placeholder="Max ₹">
+        </div>
+
+        <button class="btn primary-btn" id="applyFilters">Apply Filters</button>
+        <button class="btn outline-btn" id="resetFilters">Reset</button>
       </div>
 
-      <div class="category-row" id="categoryRow">
-        <button class="category-pill selected" data-category="All">All phones</button>
-        <button class="category-pill" data-category="Flagship">Flagship</button>
-        <button class="category-pill" data-category="Mid-range">Mid-range</button>
-        <button class="category-pill" data-category="Budget">Budget</button>
+      <div class="results-line">
+        <span id="resultCount">Showing mobiles</span>
       </div>
 
       <div class="product-grid" id="productGrid"></div>
-
-      <p class="empty-state hidden" id="emptyState">
-        No mobiles match your search.
-      </p>
     </section>
 
-    <!-- FEATURES -->
-    <section class="feature-band section-wrap">
-      <div>
-        <span class="eyebrow">A BETTER WAY TO CHOOSE</span>
-        <h2>More than a store.<br>
-          <span class="gradient-text">Your phone guide.</span>
-        </h2>
-
-        <p>
-          Understand the specs before you decide.
-          Compare the essentials and shop with confidence.
-        </p>
-
-        <a class="btn btn-primary" href="#compare">
-          Compare smartphones ↗
-        </a>
+    <!-- AI FINDER -->
+    <section class="section finder-section" id="finder">
+      <div class="section-heading reveal">
+        <span class="tag">SMART RECOMMENDATION</span>
+        <h2>AI Mobile <span>Finder</span></h2>
+        <p>Tell us your budget and priority. We'll suggest a suitable phone.</p>
       </div>
 
-      <div class="feature-cards">
-        <article>
-          <span>01</span>
-          <b>Explore</b>
-          <p>Discover phones by brand, price and category.</p>
-        </article>
+      <div class="finder-box reveal">
+        <div>
+          <label for="finderBudget">Your Budget</label>
+          <select id="finderBudget">
+            <option value="25000">Below ₹25,000</option>
+            <option value="40000">Below ₹40,000</option>
+            <option value="70000">Below ₹70,000</option>
+            <option value="150000">Below ₹1,50,000</option>
+          </select>
+        </div>
 
-        <article>
-          <span>02</span>
-          <b>Understand</b>
-          <p>Check key specifications and customer ratings.</p>
-        </article>
+        <div>
+          <label for="finderPriority">Your Priority</label>
+          <select id="finderPriority">
+            <option value="camera">Best Camera</option>
+            <option value="gaming">Gaming & Performance</option>
+            <option value="battery">Battery</option>
+            <option value="balanced">All-round Performance</option>
+          </select>
+        </div>
 
-        <article>
-          <span>03</span>
-          <b>Choose</b>
-          <p>Compare your shortlist and add favourites to cart.</p>
-        </article>
+        <button class="btn primary-btn" id="findMobileBtn">Find My Mobile ✨</button>
+        <div id="finderResult" class="finder-result">
+          Your recommended mobile will appear here.
+        </div>
       </div>
+    </section>
+
+    <!-- WISHLIST -->
+    <section class="section" id="wishlist">
+      <div class="section-heading reveal">
+        <span class="tag">YOUR FAVOURITES</span>
+        <h2>My <span>Wishlist</span></h2>
+        <p>Your saved smartphones.</p>
+      </div>
+      <div class="product-grid" id="wishlistGrid"></div>
+    </section>
+
+    <!-- CART -->
+    <section class="section" id="cart">
+      <div class="section-heading reveal">
+        <span class="tag">YOUR SELECTION</span>
+        <h2>Shopping <span>Cart</span></h2>
+      </div>
+
+      <div class="cart-layout">
+        <div id="cartItems" class="cart-items"></div>
+
+        <div class="cart-summary">
+          <h3>Order Summary</h3>
+          <div class="summary-row"><span>Subtotal</span><strong id="cartSubtotal">₹0</strong></div>
+          <div class="summary-row"><span>Discount</span><strong id="cartDiscount">₹0</strong></div>
+          <div class="summary-row total-row"><span>Total</span><strong id="cartTotal">₹0</strong></div>
+
+          <div class="coupon-box">
+            <input type="text" id="couponInput" placeholder="Enter coupon code">
+            <button class="btn primary-btn" id="applyCoupon">Apply</button>
+          </div>
+          <small id="couponMessage">Try demo coupon: MG10</small>
+
+          <button class="btn primary-btn full-btn" id="placeOrderBtn">Place Demo Order</button>
+          <p class="demo-note">Demo only — no payment will be collected.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- OFFERS -->
+    <section class="section" id="offers">
+      <div class="section-heading reveal">
+        <span class="tag">SPECIAL DEALS</span>
+        <h2>Offers & <span>Coupons</span></h2>
+      </div>
+
+      <div class="offer-grid">
+        <div class="offer-card reveal">
+          <span>WELCOME OFFER</span>
+          <h3>10% OFF</h3>
+          <p>Demo discount on your cart.</p>
+          <button class="coupon-copy" data-coupon="MG10">Copy MG10</button>
+        </div>
+        <div class="offer-card reveal">
+          <span>PREMIUM DEAL</span>
+          <h3>MG500</h3>
+          <p>Demo ₹500 discount on eligible carts.</p>
+          <button class="coupon-copy" data-coupon="MG500">Copy MG500</button>
+        </div>
+      </div>
+      <p class="demo-note">Coupons are sample website features, not real payment offers.</p>
     </section>
 
     <!-- COMPARE -->
-    <section class="section-wrap section" id="compare">
-      <div class="section-heading">
-        <div>
-          <span class="eyebrow">SIDE BY SIDE</span>
-          <h2>Compare your <span class="gradient-text">shortlist.</span></h2>
-          <p>Select up to three phones from the product cards.</p>
-        </div>
+    <section class="section" id="compare">
+      <div class="section-heading reveal">
+        <span class="tag">MAKE A SMART CHOICE</span>
+        <h2>Compare <span>Mobiles</span></h2>
+        <p>Select up to three phones from the product cards.</p>
       </div>
+      <div id="compareArea" class="compare-area">No mobiles selected for comparison.</div>
+    </section>
 
-      <div class="compare-box" id="compareBox">
-        <div class="compare-empty">
-          Select Compare on any mobile card.
-        </div>
+    <!-- ORDERS -->
+    <section class="section" id="orders">
+      <div class="section-heading reveal">
+        <span class="tag">YOUR ACTIVITY</span>
+        <h2>Order <span>History</span></h2>
+        <p>Demo orders saved in this browser.</p>
       </div>
+      <div id="orderHistory" class="order-history"></div>
     </section>
 
     <!-- REVIEWS -->
-    <section class="section-wrap section" id="reviews">
-      <div class="section-heading">
-        <div>
-          <span class="eyebrow">COMMUNITY VOICES</span>
-          <h2>What people <span class="gradient-text">are saying.</span></h2>
-          <p>Customer feedback for featured phones.</p>
-        </div>
-
-        <button class="btn btn-ghost" id="writeReviewBtn">
-          Write a review ＋
-        </button>
+    <section class="section" id="reviews">
+      <div class="section-heading reveal">
+        <span class="tag">CUSTOMER FEEDBACK</span>
+        <h2>Customer <span>Reviews</span></h2>
       </div>
 
-      <div class="review-grid" id="reviewGrid"></div>
+      <form id="reviewForm" class="review-form">
+        <input type="text" id="reviewName" placeholder="Your name" required>
+        <select id="reviewRating">
+          <option value="5">★★★★★ - Excellent</option>
+          <option value="4">★★★★ - Very Good</option>
+          <option value="3">★★★ - Good</option>
+          <option value="2">★★ - Average</option>
+          <option value="1">★ - Needs Improvement</option>
+        </select>
+        <textarea id="reviewText" placeholder="Write your review..." required></textarea>
+        <button class="btn primary-btn" type="submit">Submit Review</button>
+      </form>
+      <div id="reviewList" class="review-grid"></div>
     </section>
 
     <!-- ABOUT -->
-    <section class="newsletter section-wrap" id="about">
-      <div>
-        <span class="eyebrow">STAY IN THE LOOP</span>
-        <h2>Good tech. <span class="gradient-text">Clear choices.</span></h2>
-        <p>
-          MG MOBILES brings mobile discovery, reviews and shopping together.
-        </p>
+    <section class="section about-section" id="about">
+      <div class="section-heading reveal">
+        <span class="tag">ABOUT US</span>
+        <h2>Welcome to <span>MG MOBILES</span></h2>
+        <p>A modern mobile discovery and shopping demo experience.</p>
       </div>
-
-      <a class="btn btn-primary" href="#mobiles">Find your mobile ↗</a>
     </section>
-
   </main>
 
-  <!-- FOOTER -->
-  <footer class="footer">
-    <a class="brand" href="#home">
-      <span class="brand-mark">MG</span>
-      <span>MG<span class="brand-accent">MOBILES</span></span>
-    </a>
-
-    <p>© <span id="year"></span> MG MOBILES.</p>
-
-    <div>
-      <a href="#mobiles">Mobiles</a>
-      <a href="#reviews">Reviews</a>
-      <a href="#about">About</a>
-    </div>
+  <footer>
+    <a href="#" class="logo">MG <span>MOBILES</span></a>
+    <p>© 2026 MG MOBILES. Demo website.</p>
+    <p>Explore. Compare. Discover.</p>
   </footer>
 
-  <!-- CART -->
-  <div class="overlay" id="cartOverlay">
-    <aside class="drawer">
-      <div class="drawer-head">
-        <div>
-          <span class="eyebrow">YOUR BAG</span>
-          <h3>Shopping cart</h3>
-        </div>
-        <button class="icon-btn" id="cartClose">✕</button>
-      </div>
-
-      <div id="cartItems" class="cart-items"></div>
-
-      <div class="cart-bottom">
-        <div class="total-line">
-          <span>Subtotal</span>
-          <strong id="cartTotal">₹0</strong>
-        </div>
-
-        <small>Demo checkout only. No payment will be collected.</small>
-
-        <button class="btn btn-primary full-btn" id="checkoutBtn">
-          Continue to checkout ↗
-        </button>
-      </div>
-    </aside>
-  </div>
-
-  <!-- PRODUCT DETAILS -->
-  <div class="modal-backdrop" id="detailModal">
-    <div class="modal-card">
-      <button class="modal-close" data-close="detailModal">✕</button>
-      <div id="detailContent"></div>
+  <!-- PRODUCT MODAL -->
+  <div class="modal" id="productModal">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose">×</button>
+      <div id="modalDetails"></div>
     </div>
   </div>
 
-  <!-- REVIEW FORM -->
-  <div class="modal-backdrop" id="reviewModal">
-    <div class="modal-card form-modal">
-      <button class="modal-close" data-close="reviewModal">✕</button>
+  <!-- WHATSAPP SUPPORT -->
+  <a class="whatsapp-btn" id="whatsappBtn" href="#" target="_blank" rel="noopener">
+    <span>☏</span> WhatsApp Support
+  </a>
 
-      <span class="eyebrow">YOUR EXPERIENCE</span>
-      <h3>Write a review</h3>
-
-      <form id="reviewForm">
-        <label>
-          Your name
-          <input name="name" required maxlength="40"
-            placeholder="Enter your name">
-        </label>
-
-        <label>
-          Mobile
-          <select name="product" id="reviewProduct"></select>
-        </label>
-
-        <label>
-          Rating
-          <select name="rating">
-            <option value="5">★★★★★ — Excellent</option>
-            <option value="4">★★★★ — Very good</option>
-            <option value="3">★★★ — Good</option>
-            <option value="2">★★ — Fair</option>
-            <option value="1">★ — Poor</option>
-          </select>
-        </label>
-
-        <label>
-          Your review
-          <textarea name="comment" required maxlength="400"
-            placeholder="Share your experience..."></textarea>
-        </label>
-
-        <button class="btn btn-primary full-btn">
-          Submit review
-        </button>
-      </form>
-    </div>
-  </div>
-
-  <div class="toast" id="toast"></div>
+  <div id="toast" class="toast"></div>
 
   <script src="script.js"></script>
 </body>
